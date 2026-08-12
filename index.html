@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Form Undangan Maulid Nabi Muhammad SAW</title>
+      <meta name="description" content="Form Penginputan Peringatan Maulid Nabi Muhammad SAW">
+      <meta name="keywords" content="Maulid Nabi, Form Maulid Nabi">
+      <style>
+         body {
+            background-color: #f0f0f0;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+         }
+
+         .action-bar {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+         }
+
+         .btn-print {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+         }
+
+         .btn-print:hover {
+            background-color: #004494;
+         }
+
+         .a4-container {
+            background-color: white;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 2.5cm;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+            box-sizing: border-box;
+            font-size: 12pt;
+            line-height: 1.5;
+         }
+
+         .header {
+            text-align: center;
+            line-height: 1.2;
+            margin-bottom: 10px;
+         }
+
+         .header h3,
+         .header h2 {
+            margin: 0;
+            text-transform: uppercase;
+         }
+
+         .header h3 {
+            font-size: 14pt;
+         }
+
+         .header h2 {
+            font-size: 16pt;
+            font-weight: bold;
+         }
+
+         .header p {
+            margin: 5px 0 0 0;
+            font-size: 11pt;
+         }
+
+         .divider {
+            border: none;
+            border-top: 2px solid black;
+            border-bottom: 1px solid black;
+            height: 2px;
+            margin-bottom: 20px;
+         }
+
+         .fillable {
+            border: none;
+            border-bottom: 1px dashed #777;
+            background: transparent;
+            font-family: inherit;
+            font-size: inherit;
+            outline: none;
+            padding: 2px 5px;
+         }
+
+         .fillable:focus {
+            border-bottom: 1px solid #0056b3;
+            background-color: #f9f9f9;
+         }
+
+         table {
+            width: 100%;
+            border-collapse: collapse;
+         }
+
+         td {
+            vertical-align: top;
+            padding: 2px 0;
+         }
+
+         .indent-text {
+            text-align: justify;
+            text-indent: 40px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+         }
+
+         /* Print Media Query */
+         @media print {
+            body {
+               background-color: white;
+               margin: 0;
+               padding: 0;
+               display: block;
+            }
+
+            .a4-container {
+               box-shadow: none;
+               width: 100%;
+               min-height: auto;
+               padding: 0;
+               margin: 0;
+            }
+
+            @page {
+               size: A4;
+               margin: 2.5cm;
+            }
+
+            .action-bar {
+               display: none !important;
+            }
+
+            .fillable {
+               border-bottom: none !important;
+               background: transparent !important;
+            }
+         }
+      </style>
+   </head>
+
+   <body>
+
+      <div class="action-bar no-print">
+         <button class="btn-print" onclick="window.print()">🖨️ Print / Save PDF</button>
+      </div>
+
+      <div class="a4-container">
+         <!-- KOP SURAT -->
+         <div class="header">
+            <h3>Panitia Peringatan Hari Besar Islam (PHBI)</h3>
+            <h2><input type="text" class="fillable" style="width: 90%; text-align: center;" placeholder="..."></h2>
+            <p><input type="text" class="fillable" style="width: 90%;" placeholder="..." /></p>
+         </div>
+         <hr class="divider">
+
+         <!-- META SURAT -->
+         <table>
+            <tr>
+               <td style="width: 12%;">Nomor</td>
+               <td style="width: 2%;">:</td>
+               <td style="width: 46%;">
+                  <input type="text" class="fillable" style="width: 40px; text-align: center;" placeholder="...">/PHBI -
+                  <input type="text" class="fillable" style="width: 5%; text-align: center;" placeholder="...">/<input
+                     type="text" class="fillable" style="width: 40px; text-align: center;" placeholder="...">/2026
+               </td>
+            </tr>
+            <tr>
+               <td>Lampiran</td>
+               <td>:</td>
+               <td><input type="text" class="fillable" style="width: 80%;" placeholder="..."></td>
+            </tr>
+            <tr>
+               <td>Perihal</td>
+               <td>:</td>
+               <td>Undangan Peringatan Maulid Nabi Muhammad SAW 1448 H</td>
+            </tr>
+         </table>
+         <br>
+         <table>
+            <tr>
+               <td style="width: 40%;">Kepada Yth.,</td>
+            </tr>
+            <tr>
+               <td>Bapak/Ibu/Sdr/i <input type="text" class="fillable" style="width: 80%;" placeholder="..."></td>
+            </tr>
+            <tr>
+               <td>di</td>
+            </tr>
+            <tr>
+               <td>tempat <input type="text" class="fillable" style="width: 80%;" placeholder="..."></td>
+            </tr>
+         </table>
+
+         <!-- ISI SURAT -->
+         <br>
+         <p>Assalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+
+         <p class="indent-text">Puji syukur kita panjatkan kehadirat Allah SWT yang senantiasa melimpahkan rahmat dan
+            karunia-Nya kepada kita semua. Shalawat serta salam senantiasa tercurahkan kepada junjungan kita Nabi
+            Muhammad SAW, beserta keluarga, sahabat, dan umatnya hingga akhir zaman.</p>
+
+         <p class="indent-text">Dalam rangka memperingati hari kelahiran Baginda Nabi Muhammad SAW 1448 H / 2026 M, kami
+            segenap Panitia Peringatan Hari Besar Islam (PHBI) <input type="text" class="fillable"
+               style="width: 27.5%; max-width: 100%; text-wrap-mode: wrap;" placeholder="..." maxlength="64"> mengundang
+            Bapak/Ibu/Sdr/i untuk
+            hadir dan memeriahkan acara tersebut, yang Insya Allah akan diselenggarakan pada:</p>
+
+         <table style="width: 90%; margin-left: 40px;">
+            <tr>
+               <td style="width: 25%;">Hari/Tanggal</td>
+               <td style="width: 2%;">:</td>
+               <td><input type="text" class="fillable" style="width: 90%;" placeholder="..."></td>
+            </tr>
+            <tr>
+               <td>Waktu</td>
+               <td>:</td>
+               <td>Pukul <input type="text" class="fillable" style="width: 80px;" placeholder="..."> WIB s.d. Selesai
+               </td>
+            </tr>
+            <tr>
+               <td>Tempat</td>
+               <td>:</td>
+               <td><input type="text" class="fillable" style="width: 90%;" placeholder="..."></td>
+            </tr>
+            <tr>
+               <td>Penceramah</td>
+               <td>:</td>
+               <td><textarea class="fillable" style="width: 90%;"></textarea></td>
+            </tr>
+         </table>
+
+         <p class="indent-text">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Sdr/i berkenan
+            hadir untuk bersama-sama mensyiarkan agama Islam dan menjalin tali silaturahmi.</p>
+
+         <p class="indent-text">Demikian undangan ini kami sampaikan, atas perhatian dan kehadirannya kami ucapkan
+            <i>jazakumullah khairan katsiran</i>.
+         </p>
+
+         <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+
+         <!-- TANDA TANGAN -->
+         <div style="text-align: right; margin-top: 15px;">
+            <input type="text" class="fillable"
+               style="width: 13%; max-width: 100%; text-align: end; text-wrap-mode: wrap;" maxlength="64"
+               placeholder="Kota">,
+            <input type="text" class="fillable" style="width: 86px; max-width: 100%; text-align: center;"
+               placeholder="Tanggal">2026
+         </div>
+
+         <table style="width: 100%; text-align: center; margin-top: 15px;">
+            <tr>
+               <td style="width: 50%;">Ketua Panitia</td>
+               <td style="width: 50%;">Sekretaris Panitia</td>
+            </tr>
+            <tr>
+               <td style="height: 80px;"></td>
+               <td></td>
+            </tr>
+            <tr>
+               <td>(<input type="text" class="fillable" style="width: 180px; text-align: center;"
+                     placeholder="Nama Ketua">)</td>
+               <td>(<input type="text" class="fillable" style="width: 180px; text-align: center;"
+                     placeholder="Nama Sekretaris">)</td>
+            </tr>
+         </table>
+
+         <div style="text-align: center; margin-top: 20px;">
+            Mengetahui,<br>
+            Ketua DKM <input type="text" class="fillable"
+               style="width: 28%; text-align: start; text-wrap-mode: wrap; max-width: 100%;"
+               placeholder="..."><br><br><br><br><br>
+            (<input type="text" class="fillable" style="width: 220px; text-align: center;"
+               placeholder="Nama Ketua DKM">)
+         </div>
+
+      </div>
+
+   </body>
+
+</html>
